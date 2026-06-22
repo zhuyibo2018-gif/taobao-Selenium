@@ -1,0 +1,40 @@
+# 创建 .gitignore
+echo "# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 项目数据
+data/
+output/
+debug/
+*.csv
+*.json
+*.log
+
+# Chrome 用户数据
+.chrome-taobao-profile/
+
+# 登录状态
+*_state.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# PyCharm 缓存
+.cache/
+" > .gitignore
